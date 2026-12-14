@@ -26,7 +26,7 @@ int main(void)
         printf("Error: Invalid choice\n");
         return 0;
     }
-    char upper == (char)toupper((unsigned char)choice);
+    char upper = (char)toupper((unsigned char)choice);
 
     if(upper== (char)toupper((unsigned char)LETTER_C_TO_F)){
         result = value * 9.0 / 5.0 + 32.0;

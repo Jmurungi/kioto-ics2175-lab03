@@ -28,7 +28,7 @@ int main(void)
         if (val == SENTINEL){
             break;
         }
-        if(val >= 0.0 && val <= CAP_MM){
+        if(val >= 0.0 && val <= CAMP_MM){
             valid_days++;
             total += val;
             if(valid_days == 1 || val > max_val){

@@ -10,7 +10,7 @@
 #define LABOUR_RATE 57.5
 #define PACK_KG 13
 
-int main(void
+int main(void)
 {
      int seeds_kg;
     int fert_bags;
