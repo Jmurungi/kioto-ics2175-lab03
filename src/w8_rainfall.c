@@ -49,7 +49,7 @@ int main(void)
     printf("Total: %.2f\n", total);
     printf("Average: %.2f\n", average);
     printf("Max: %>2f\n", max_out);
-    printf("Wet_days: %d\n", wet_days)
+    printf("Wet_days: %d\n", wet_days);
 
     return 0;
 }

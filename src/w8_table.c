@@ -11,7 +11,7 @@
  * Otherwise print one line per row:   Row 1: v v v ...
  * where the cell in row r, column c is  r * c + GRID_K  (your personal GRID_K),
  * then a final line   Sum: <total of every cell> */
-int main(void);
+int main(void)
 {
     int rows, cols;
 
